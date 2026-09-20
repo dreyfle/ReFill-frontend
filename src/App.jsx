@@ -1,9 +1,11 @@
 import { ComponentExample } from "@/components/component-example";
-import { AccordionDemo } from "./components/accordion-demo";
+import { AccordionSummary } from "./components/accordion-summary";
+import { ItemForm } from "./components/item-form.jsx";
 
 export function App() {
 // return <ComponentExample />;
-  return <AccordionDemo />;
+  // return <AccordionSummary />;
+  return <ItemForm />;
 }
 
 export default App;

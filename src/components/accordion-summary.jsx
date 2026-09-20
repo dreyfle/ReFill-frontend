@@ -14,6 +14,14 @@ import {
   CardTitle,
 } from "@/components/ui/card"
 import { Button } from "@/components/ui/button"
+import { Badge } from "@/components/ui/badge"
+import { 
+  Plus, 
+  Minus,
+  PhilippinePeso,
+  ArrowUpRightIcon,
+  
+} from "lucide-react"
 import { summary_data } from "../test_data.js" 
 import { useEffect, useState } from "react"
 
@@ -28,15 +36,15 @@ function AccordionComponent({level, item_value, trigger_title, content, isFinalE
       className="w-full shadow-sm rounded-tl-lg rounded-bl-lg rounded-br-lg"
       collapsible="true"
     >
-      <AccordionItem value={item_value} className="border-r-0">
-        <AccordionTrigger className="px-4">
+      <AccordionItem value={item_value} className="border-r-0 ">
+        <AccordionTrigger className="px-4 text-xl">
           <div className="flex justify-between w-full">
             <span className="">
               {trigger_title}
             </span>
           </div>
         </AccordionTrigger>
-        <AccordionContent className="flex flex-col gap-1 text-balance h-full ml-2 pl-4 pt-1">
+        <AccordionContent className="flex flex-col text-balance h-full ml-2 pl-4 pt-1">
           {/* {
             Array.isArray(content) ? (
               // displaying the individual items
@@ -67,16 +75,32 @@ function AccordionComponent({level, item_value, trigger_title, content, isFinalE
               // displaying the individual items
               content.map((item, index) => (
                 <Card key={`${level}-${index}`}>
-                  <CardHeader>
-                    <CardTitle>{item?.attributes?.tip_size}</CardTitle>
-                    <CardAction className="flex gap-2 items-center">
-                      <span className="flex-end">{item?.quantity} / {item?.target_quantity}</span>
-                      
-                      <Button onClick={()=>alert("Test")}>Add</Button>
+                  <CardHeader className="flex flex-wrap items-center justify-between text-xl">
+                    <CardTitle className="text-xl">{item?.attributes?.tip_size}</CardTitle>
+                    <CardAction className="flex gap-2 items-center flex-wrap">
+                      <div className="flex gap-1 flex-end flex-wrap items-center text-base text-gray-600">
+                        {/* <span>Quantity:</span>  */}
+                        <Badge variant="outline">
+                          {/* {item?.quantity} / {item?.target_quantity} */}
+                          Quantity: {item?.quantity} / {item?.target_quantity}
+                        </Badge>
+                      </div>
+                      <div className="flex items-center">
+                        <Button onClick={()=>alert("Test")} size="icon" className="rounded-full"><Plus/></Button>
+                        <Button onClick={()=>alert("Test")} variant="outline" size="icon" className="rounded-full"><Minus/></Button>
+                      </div>
                     </CardAction>
                   </CardHeader>
-                  <CardContent>
-                    <p>Card Content</p>
+                  <CardContent className="flex flex-wrap items-center gap-1">
+                    <Badge>
+                      <PhilippinePeso data-icon="inline-start" />
+                      {item?.price}
+                    </Badge>
+                    <Badge asChild variant="secondary">
+                      <a href="#link" className="no-underline">
+                        Order <ArrowUpRightIcon data-icon="inline-end" />
+                      </a>
+                    </Badge>
                   </CardContent>
                 </Card>
               )) 
@@ -94,7 +118,7 @@ function AccordionComponent({level, item_value, trigger_title, content, isFinalE
 }
 
 
-export function AccordionDemo() {
+export function AccordionSummary() {
   const [summaryData, setSummaryData] = useState({});
 
   useEffect(()=>{
@@ -105,7 +129,12 @@ export function AccordionDemo() {
     <div className="flex flex-col gap-2 m-4 border-r rounded-lg">
       {
         Object.entries(summaryData).map(([key,value], index) => (
-          <AccordionComponent key={`1-${index}`} level={1} item_value={`1-${index}`} trigger_title={key} content={value} />
+          <AccordionComponent 
+            key={`1-${index}`} 
+            level={1} 
+            item_value={`1-${index}`} 
+            trigger_title={key} 
+            content={value} />
         ))
       }
     </div>

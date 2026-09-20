@@ -170,6 +170,522 @@ export const summary_data = {
                     }
                 }
             ]
+        },
+
+        "Lamy2": {
+            "Blue": [
+                {
+                    "id": 4,
+                    "item": 7,
+                    "sku": "7-BLUE-05",
+                    "price": "29.95",
+                    "quantity": 40,
+                    "target_quantity": 20,
+                    "attributes": {
+                        "color": "Blue",
+                        "tip_size": "0.5"
+                    },
+                    "brand_details": {
+                        "id": 16,
+                        "name": "Lamy",
+                        "description": "German brand known for the Safari fountain pen."
+                    },
+                    "category_details": {
+                        "id": 3,
+                        "name": "Pen",
+                        "description": "Writing instruments that use ink to create marks on paper or other surfaces.",
+                        "attribute_schema": [
+                            "color",
+                            "tip_size"
+                        ]
+                    },
+                    "item_details": {
+                        "name": "Lamy Safari",
+                        "category_name": "Pen",
+                        "brand_name": "Lamy"
+                    }
+                },
+                {
+                    "id": 20,
+                    "item": 7,
+                    "sku": "7-BLUE-05",
+                    "price": "29.95",
+                    "quantity": 40,
+                    "target_quantity": 20,
+                    "attributes": {
+                        "color": "Blue",
+                        "tip_size": "0.5"
+                    },
+                    "brand_details": {
+                        "id": 16,
+                        "name": "Lamy",
+                        "description": "German brand known for the Safari fountain pen."
+                    },
+                    "category_details": {
+                        "id": 3,
+                        "name": "Pen",
+                        "description": "Writing instruments that use ink to create marks on paper or other surfaces.",
+                        "attribute_schema": [
+                            "color",
+                            "tip_size"
+                        ]
+                    },
+                    "item_details": {
+                        "name": "Lamy Safari",
+                        "category_name": "Pen",
+                        "brand_name": "Lamy"
+                    }
+                }
+            ]
+        },
+        "Pilot2": {
+            "Black": [
+                {
+                    "id": 1,
+                    "item": 4,
+                    "sku": "4-BLACK-07",
+                    "price": "2.29",
+                    "quantity": 150,
+                    "target_quantity": 100,
+                    "attributes": {
+                        "color": "Black",
+                        "tip_size": "0.7"
+                    },
+                    "brand_details": {
+                        "id": 13,
+                        "name": "Pilot",
+                        "description": "Popular Japanese pen manufacturer, known for G2."
+                    },
+                    "category_details": {
+                        "id": 3,
+                        "name": "Pen",
+                        "description": "Writing instruments that use ink to create marks on paper or other surfaces.",
+                        "attribute_schema": [
+                            "color",
+                            "tip_size"
+                        ]
+                    },
+                    "item_details": {
+                        "name": "Pilot G2 07",
+                        "category_name": "Pen",
+                        "brand_name": "Pilot"
+                    }
+                }
+            ]
+        },
+        "Uni-ball2": {
+            "Blue": [
+                {
+                    "id": 2,
+                    "item": 5,
+                    "sku": "5-BLUE-038",
+                    "price": "2.49",
+                    "quantity": 80,
+                    "target_quantity": 50,
+                    "attributes": {
+                        "color": "Blue",
+                        "tip_size": "0.38"
+                    },
+                    "brand_details": {
+                        "id": 14,
+                        "name": "Uni-ball",
+                        "description": "Known for the Signo and Jetstream lines."
+                    },
+                    "category_details": {
+                        "id": 3,
+                        "name": "Pen",
+                        "description": "Writing instruments that use ink to create marks on paper or other surfaces.",
+                        "attribute_schema": [
+                            "color",
+                            "tip_size"
+                        ]
+                    },
+                    "item_details": {
+                        "name": "Uni-ball Signo DX",
+                        "category_name": "Pen",
+                        "brand_name": "Uni-ball"
+                    }
+                }
+            ]
+        },
+        "Zebra2": {
+            "Red": [
+                {
+                    "id": 3,
+                    "item": 6,
+                    "sku": "6-RED-05",
+                    "price": "1.99",
+                    "quantity": 200,
+                    "target_quantity": 100,
+                    "attributes": {
+                        "color": "Red",
+                        "tip_size": "0.5"
+                    },
+                    "brand_details": {
+                        "id": 15,
+                        "name": "Zebra",
+                        "description": "Japanese manufacturer, known for Sarasa and Mildliner."
+                    },
+                    "category_details": {
+                        "id": 3,
+                        "name": "Pen",
+                        "description": "Writing instruments that use ink to create marks on paper or other surfaces.",
+                        "attribute_schema": [
+                            "color",
+                            "tip_size"
+                        ]
+                    },
+                    "item_details": {
+                        "name": "Zebra Sarasa Clip",
+                        "category_name": "Pen",
+                        "brand_name": "Zebra"
+                    }
+                }
+            ]
+        },
+
+        "Lamy3": {
+            "Blue": [
+                {
+                    "id": 4,
+                    "item": 7,
+                    "sku": "7-BLUE-05",
+                    "price": "29.95",
+                    "quantity": 40,
+                    "target_quantity": 20,
+                    "attributes": {
+                        "color": "Blue",
+                        "tip_size": "0.5"
+                    },
+                    "brand_details": {
+                        "id": 16,
+                        "name": "Lamy",
+                        "description": "German brand known for the Safari fountain pen."
+                    },
+                    "category_details": {
+                        "id": 3,
+                        "name": "Pen",
+                        "description": "Writing instruments that use ink to create marks on paper or other surfaces.",
+                        "attribute_schema": [
+                            "color",
+                            "tip_size"
+                        ]
+                    },
+                    "item_details": {
+                        "name": "Lamy Safari",
+                        "category_name": "Pen",
+                        "brand_name": "Lamy"
+                    }
+                },
+                {
+                    "id": 20,
+                    "item": 7,
+                    "sku": "7-BLUE-05",
+                    "price": "29.95",
+                    "quantity": 40,
+                    "target_quantity": 20,
+                    "attributes": {
+                        "color": "Blue",
+                        "tip_size": "0.5"
+                    },
+                    "brand_details": {
+                        "id": 16,
+                        "name": "Lamy",
+                        "description": "German brand known for the Safari fountain pen."
+                    },
+                    "category_details": {
+                        "id": 3,
+                        "name": "Pen",
+                        "description": "Writing instruments that use ink to create marks on paper or other surfaces.",
+                        "attribute_schema": [
+                            "color",
+                            "tip_size"
+                        ]
+                    },
+                    "item_details": {
+                        "name": "Lamy Safari",
+                        "category_name": "Pen",
+                        "brand_name": "Lamy"
+                    }
+                }
+            ]
+        },
+        "Pilot3": {
+            "Black": [
+                {
+                    "id": 1,
+                    "item": 4,
+                    "sku": "4-BLACK-07",
+                    "price": "2.29",
+                    "quantity": 150,
+                    "target_quantity": 100,
+                    "attributes": {
+                        "color": "Black",
+                        "tip_size": "0.7"
+                    },
+                    "brand_details": {
+                        "id": 13,
+                        "name": "Pilot",
+                        "description": "Popular Japanese pen manufacturer, known for G2."
+                    },
+                    "category_details": {
+                        "id": 3,
+                        "name": "Pen",
+                        "description": "Writing instruments that use ink to create marks on paper or other surfaces.",
+                        "attribute_schema": [
+                            "color",
+                            "tip_size"
+                        ]
+                    },
+                    "item_details": {
+                        "name": "Pilot G2 07",
+                        "category_name": "Pen",
+                        "brand_name": "Pilot"
+                    }
+                }
+            ]
+        },
+        "Uni-ball3": {
+            "Blue": [
+                {
+                    "id": 2,
+                    "item": 5,
+                    "sku": "5-BLUE-038",
+                    "price": "2.49",
+                    "quantity": 80,
+                    "target_quantity": 50,
+                    "attributes": {
+                        "color": "Blue",
+                        "tip_size": "0.38"
+                    },
+                    "brand_details": {
+                        "id": 14,
+                        "name": "Uni-ball",
+                        "description": "Known for the Signo and Jetstream lines."
+                    },
+                    "category_details": {
+                        "id": 3,
+                        "name": "Pen",
+                        "description": "Writing instruments that use ink to create marks on paper or other surfaces.",
+                        "attribute_schema": [
+                            "color",
+                            "tip_size"
+                        ]
+                    },
+                    "item_details": {
+                        "name": "Uni-ball Signo DX",
+                        "category_name": "Pen",
+                        "brand_name": "Uni-ball"
+                    }
+                }
+            ]
+        },
+        "Zebra3": {
+            "Red": [
+                {
+                    "id": 3,
+                    "item": 6,
+                    "sku": "6-RED-05",
+                    "price": "1.99",
+                    "quantity": 200,
+                    "target_quantity": 100,
+                    "attributes": {
+                        "color": "Red",
+                        "tip_size": "0.5"
+                    },
+                    "brand_details": {
+                        "id": 15,
+                        "name": "Zebra",
+                        "description": "Japanese manufacturer, known for Sarasa and Mildliner."
+                    },
+                    "category_details": {
+                        "id": 3,
+                        "name": "Pen",
+                        "description": "Writing instruments that use ink to create marks on paper or other surfaces.",
+                        "attribute_schema": [
+                            "color",
+                            "tip_size"
+                        ]
+                    },
+                    "item_details": {
+                        "name": "Zebra Sarasa Clip",
+                        "category_name": "Pen",
+                        "brand_name": "Zebra"
+                    }
+                }
+            ]
+        },
+
+        "Lamy4": {
+            "Blue": [
+                {
+                    "id": 4,
+                    "item": 7,
+                    "sku": "7-BLUE-05",
+                    "price": "29.95",
+                    "quantity": 40,
+                    "target_quantity": 20,
+                    "attributes": {
+                        "color": "Blue",
+                        "tip_size": "0.5"
+                    },
+                    "brand_details": {
+                        "id": 16,
+                        "name": "Lamy",
+                        "description": "German brand known for the Safari fountain pen."
+                    },
+                    "category_details": {
+                        "id": 3,
+                        "name": "Pen",
+                        "description": "Writing instruments that use ink to create marks on paper or other surfaces.",
+                        "attribute_schema": [
+                            "color",
+                            "tip_size"
+                        ]
+                    },
+                    "item_details": {
+                        "name": "Lamy Safari",
+                        "category_name": "Pen",
+                        "brand_name": "Lamy"
+                    }
+                },
+                {
+                    "id": 20,
+                    "item": 7,
+                    "sku": "7-BLUE-05",
+                    "price": "29.95",
+                    "quantity": 40,
+                    "target_quantity": 20,
+                    "attributes": {
+                        "color": "Blue",
+                        "tip_size": "0.5"
+                    },
+                    "brand_details": {
+                        "id": 16,
+                        "name": "Lamy",
+                        "description": "German brand known for the Safari fountain pen."
+                    },
+                    "category_details": {
+                        "id": 3,
+                        "name": "Pen",
+                        "description": "Writing instruments that use ink to create marks on paper or other surfaces.",
+                        "attribute_schema": [
+                            "color",
+                            "tip_size"
+                        ]
+                    },
+                    "item_details": {
+                        "name": "Lamy Safari",
+                        "category_name": "Pen",
+                        "brand_name": "Lamy"
+                    }
+                }
+            ]
+        },
+        "Pilot4": {
+            "Black": [
+                {
+                    "id": 1,
+                    "item": 4,
+                    "sku": "4-BLACK-07",
+                    "price": "2.29",
+                    "quantity": 150,
+                    "target_quantity": 100,
+                    "attributes": {
+                        "color": "Black",
+                        "tip_size": "0.7"
+                    },
+                    "brand_details": {
+                        "id": 13,
+                        "name": "Pilot",
+                        "description": "Popular Japanese pen manufacturer, known for G2."
+                    },
+                    "category_details": {
+                        "id": 3,
+                        "name": "Pen",
+                        "description": "Writing instruments that use ink to create marks on paper or other surfaces.",
+                        "attribute_schema": [
+                            "color",
+                            "tip_size"
+                        ]
+                    },
+                    "item_details": {
+                        "name": "Pilot G2 07",
+                        "category_name": "Pen",
+                        "brand_name": "Pilot"
+                    }
+                }
+            ]
+        },
+        "Uni-ball4": {
+            "Blue": [
+                {
+                    "id": 2,
+                    "item": 5,
+                    "sku": "5-BLUE-038",
+                    "price": "2.49",
+                    "quantity": 80,
+                    "target_quantity": 50,
+                    "attributes": {
+                        "color": "Blue",
+                        "tip_size": "0.38"
+                    },
+                    "brand_details": {
+                        "id": 14,
+                        "name": "Uni-ball",
+                        "description": "Known for the Signo and Jetstream lines."
+                    },
+                    "category_details": {
+                        "id": 3,
+                        "name": "Pen",
+                        "description": "Writing instruments that use ink to create marks on paper or other surfaces.",
+                        "attribute_schema": [
+                            "color",
+                            "tip_size"
+                        ]
+                    },
+                    "item_details": {
+                        "name": "Uni-ball Signo DX",
+                        "category_name": "Pen",
+                        "brand_name": "Uni-ball"
+                    }
+                }
+            ]
+        },
+        "Zebra4": {
+            "Red": [
+                {
+                    "id": 3,
+                    "item": 6,
+                    "sku": "6-RED-05",
+                    "price": "1.99",
+                    "quantity": 200,
+                    "target_quantity": 100,
+                    "attributes": {
+                        "color": "Red",
+                        "tip_size": "0.5"
+                    },
+                    "brand_details": {
+                        "id": 15,
+                        "name": "Zebra",
+                        "description": "Japanese manufacturer, known for Sarasa and Mildliner."
+                    },
+                    "category_details": {
+                        "id": 3,
+                        "name": "Pen",
+                        "description": "Writing instruments that use ink to create marks on paper or other surfaces.",
+                        "attribute_schema": [
+                            "color",
+                            "tip_size"
+                        ]
+                    },
+                    "item_details": {
+                        "name": "Zebra Sarasa Clip",
+                        "category_name": "Pen",
+                        "brand_name": "Zebra"
+                    }
+                }
+            ]
         }
     },
     "Pen Refill": {
